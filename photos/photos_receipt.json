@@ -1,0 +1,62 @@
+{
+ "slug": "coucou-bakehouse",
+ "biz": "Coucou Bakehouse",
+ "detail_name": "coucou bakehouse",
+ "matched_name": "coucou bakehouse",
+ "matched_addr": "1163 Fulton St E, Grand Rapids, MI 49503",
+ "fid": "0x8819ad0063e2ad0d:0x9fdbc9d446e4ff5e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-12T00:33:28-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB50RKVi3vXF07NgvFTI9L0hETmUHy9iDb3HgGBnQkgRt0-hPQze1YOahWVtSjY5Li9WZb8CZ-qsmzkDzeqIzfPY9vf-416Q6GetM9XpYzW0-tMBMfFd3vFLkkHLrd4_Bxnk6WyDfrJipn=w900-h675-p-k-no",
+   "bytes": 228937,
+   "w": 900,
+   "h": 675,
+   "sha256": "ae04e5c3f59ac009"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLewWvGeEnkujvVVzfJ9mIvEPK1uxcJ-ukQScLI6z6H9r1tg0Hi1ZfW9qtVso7WulNzRcewUGLOfGkxfbZJm9P2izfNozWhnW1Sj3NBU6sS_aEaUbrPyWyNvigm9aHnyThqSolTYe0wTYW3o=w900-h675-p-k-no",
+   "bytes": 197321,
+   "w": 900,
+   "h": 675,
+   "sha256": "6251ce8f0a3cc7a8"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLek-4Shn-j9Qto9SfSEDo0gH7ok5VzaRIUh5bPSrpF7wLeSm9uVDn37D6tF2bW2znE9Nqccs4QPpaZyoMo8UZD20Br-ziU-iwWXTWHxrjDuAER7SYPk7RrGjVBgXJr-GGdysulgMimFzkW4=w900-h675-p-k-no",
+   "bytes": 219532,
+   "w": 900,
+   "h": 675,
+   "sha256": "58997a9247326c78"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnGIJ5EyY1_ecJHvYbY6FHwGJt7cI241uoOh27w_GCihPHC7-bLvS7ZbDEPl_YMd7T3ghourKfioIN3bbuxXzuEqVBrWo8RNSh5NlzTHUIB8LCCzmtJRoRP9zA5ygdxHlOXDYu4qTohLM=w900-h675-p-k-no",
+   "bytes": 183619,
+   "w": 900,
+   "h": 675,
+   "sha256": "7b0aab6173c46124"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8hm4UGHhY7yLrQTRJiee2-rse02Po5bcLQKPTOztIUcvoEWpW5_rRca6MrnA7CZ2Z122DWwsGQdBMdldeI7Z_dreiAdc8rXtr86FYvGDQ8u3WTd_SXoE4cGH2uQcNCNZfpwecsV3f11ct=w900-h675-p-k-no",
+   "bytes": 120002,
+   "w": 900,
+   "h": 675,
+   "sha256": "ca6a77ef36933cb6"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQfeZbvjbUrXq5N5Fl2OTtTvjIqbv-K9o8dyI98gzjH4ftJIUmHBxwSOzpTuQwz9Zf5NTBrublgCPEiTSwgBodsHWPp4MoT-m1CHBnsK9MAgFhYBmpyJvETS-JkQHSq8PUKkyliPf0C1Y=w900-h675-p-k-no",
+   "bytes": 328452,
+   "w": 900,
+   "h": 675,
+   "sha256": "b85a6c11329aefde"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
