@@ -1,0 +1,9 @@
+{
+  "name": "coucou-bakehouse-site",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
